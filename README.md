@@ -1,27 +1,25 @@
-# Hi, I'm Ethan Mwebe 👋
+# Hi, I'm Ethan Daniel Mwebe
 
-**Applied Computer Technology student · Software developer · AI product builder**
+Sophomore **Applied Computer Technology** student at **USIU-Africa** (Nairobi, KE).
 
-I enjoy turning everyday problems into useful software. My interests include practical AI assistants, automation, web applications and database-driven systems.
+My goal is simple: **make technology genuinely accessible.** I focus on building practical, lightweight solutions—from **USSD-based systems** that work without a smartphone or internet connection, to offline-first Android apps and structured backend databases—designed to solve everyday problems across Africa.
 
-## What I'm building
+### Tech Stack & Tools
+- **Mobile & Utility:** Kotlin, Flutter, Android SDK
+- **Backend & Data:** SQL (MariaDB / SQLite), Node.js, REST APIs
+- **Tools & Workflow:** Git, GitHub, XAMPP, draw.io
+- **Currently Exploring:** USSD gateways (Africa's Talking API), system design, and cybersecurity fundamentals
 
-- **WhatsApp AI Assistant** — a personal assistant focused on context-aware messaging and thoughtful automation. Currently under development.
+### What I'm Building
+- **WhatsApp AI Assistant:** A lightweight Android utility using notification listeners and the Gemini API for automated, context-aware WhatsApp replies.
+- **AssetCare:** A platform concept connecting tenants with local repair handymen, designed with streamlined workflows and local payment integration.
 
-## Technologies I've worked with
+### Looking To Collaborate On
+- **USSD applications** for financial inclusion, healthcare, or local service delivery
+- **Offline-first & low-bandwidth tools** built for feature phones and emerging markets
+- **Beginner-friendly cybersecurity projects** and learning more about secure app & API design
+- **Tech internships** where I can build impactful software and learn from strong engineering teams
 
-| Area | Tools |
-| --- | --- |
-| Backend | Python, Flask, PHP |
-| Web | HTML, CSS, JavaScript |
-| Databases | MySQL, SQLite, SQL |
-| Interests | AI integrations, mobile applications, automation |
-
-## My approach
-
-- Build around real problems and validate ideas early.
-- Keep code readable, documented and testable.
-- Treat privacy and security as part of product design.
-- Learn continuously and contribute to useful projects.
-
-This profile will grow as projects are documented and ready to share.
+### Reach Me
+- **Location:** Nairobi, Kenya
+- **Email:** ethanmwebe2@gmail.com
